@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Data
+data/
+
+# Images
+images/
+
+# IDE
+.idea/
+.vscode/
+
+# Virtual Environment
+virtualenv/
+env/
+venv/
+
+# OS generated files
+.DS_Store
+thumbs.db
+
